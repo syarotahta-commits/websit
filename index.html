@@ -1,0 +1,286 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bintan Taxi Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="car-rental/style.css"> 
+  </head>
+  <body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- HEADER -->
+    <header class="bg-green-700 text-white">
+      <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <div>
+          <a href="file:///D:/[1]TAHTA/Bintan_ride_taxi/index.html#" class="flex items-center space-x-3">
+        <!-- LOGO -->
+        <img src="image/logo.png" alt="Logo Bintan Taxi" class="h-10 w-auto">
+        <!-- TEXT -->
+        <div>
+          <h1 class="text-xl font-bold">Bintan Ride Taxi</h1>
+          <p class="text-sm">Your reliable partner for transportation in Bintan</p>
+        </div>
+        </div>
+        <div class="space-x-3 text-sm">
+          <a href="https://wa.me/6281270156042" 
+            class="bg-white text-green-700 px-3 py-1 rounded shadow hover:bg-gray-100">
+            WhatsApp Booking
+          </a>
+          <a href="mailto:bambang.sutejoo19@gmail.com" class="hover:underline">Email</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow relative z-50">
+  <div class="max-w-7xl mx-auto flex justify-center space-x-6 p-3 text-sm font-medium">
+
+    <!-- Menu -->
+    <ul class="flex space-x-6 items-center">
+      <li><a href="index.html" class="hover:text-green-600">Home</a></li>
+      <!-- Dropdown Menu -->
+       
+      <li class="relative group">
+        <a href="services."></a>
+        <button class="flex items-center space-x-1 hover:text-green-600">
+          <span>Our Services</span>
+          <svg class="w-4 h-4 mt-1 transition-transform duration-300 group-hover:rotate-180"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+
+        <!-- Dropdown list -->
+        <ul class="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md 
+                   opacity-0 invisible group-hover:opacity-100 group-hover:visible 
+                   transform scale-y-0 group-hover:scale-y-100 
+                   transition-all duration-300 origin-top z-50">
+          <li><a href="taxi_tranfer.html" class="block px-4 py-2 hover:bg-green-100">Taxi Tranfer</a></li>
+          <li><a href="car_rental.html  " class="block px-4 py-2 hover:bg-green-100">Car Rental</a></li>
+          <li><a href="#blue_lake" class="block px-4 py-2 hover:bg-green-100">Bintan Day Tour</a></li>
+        </ul>
+      </li>
+
+
+      <!-- Dropdown Menu -->
+      <li class="relative group">
+        <button class="flex items-center space-x-1 hover:text-green-600">
+          <span>Tour Package</span>
+          <svg class="w-4 h-4 mt-1 transition-transform duration-300 group-hover:rotate-180"
+               fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+
+        <!-- Dropdown list -->
+        <ul class="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md 
+                   opacity-0 invisible group-hover:opacity-100 group-hover:visible 
+                   transform scale-y-0 group-hover:scale-y-100 
+                   transition-all duration-300 origin-top z-50">
+          <li><a href="#snorkeling" class="block px-4 py-2 hover:bg-green-100">Snorkeling Tour</a></li>
+          <li><a href="#mangrove" class="block px-4 py-2 hover:bg-green-100">Mangrove Fireflies Tour</a></li>
+          <li><a href="#blue_lake" class="block px-4 py-2 hover:bg-green-100">Blue Lake And Desert Tour</a></li>
+          <li><a href="#city_tour" class="block px-4 py-2 hover:bg-green-100">City Tour</a></li>
+          <li><a href="#cycling" class="block px-4 py-2 hover:bg-green-100">Bintan Cycling Tour</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#contact" class="hover:text-green-600">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+   <!-- HERO SECTION -->
+<section class="relative bg-cover bg-center bg-no-repeat h-[500px] flex items-center justify-center text-center text-white hero-zoom"
+      style="background-image: url('image/bgmobil.jpg');">
+  <div class="absolute inset-0 bg-black/50 flex items-center justify-center">
+    <div class="text-center text-white hero-content">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Reliable Taxi & Tour in Bintan</h2>
+      <p class="mb-6 text-lg">From Airport to Hotel, City to Beach – We've Got You Covered</p>
+      <a href="https://wa.me/6281270156042" 
+        class="bg-green-600 px-6 py-3 rounded-lg text-lg font-semibold shadow hover:bg-green-500">
+        Book Now via WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="max-w-7xl mx-auto py-16 px-6 services">
+      <h3 class="text-2xl font-bold text-center mb-8 our-services">Our Services</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- TAXI TRANSFER -->
+        <div class="bg-white rounded-xl shadow p-6 text-center services-section">
+          <img src="image/mobil.png" 
+              class="mx-auto rounded mb-4" alt="Taxi Service"/>
+            <h4 class="text-xl font-semibold mb-2">Taxi Transfer</h4>
+            <p class="text-gray-600">Comfortable & reliable taxi transfer across Bintan Island.</p>
+        <!-- Start From -->
+        <p class="mt-3 text-green-700 font-bold">Start From Rp 250.000</p>
+        <!-- LINK KE TABLE HARGA -->
+         <a href="taxi_tranfer.html" class="btn">View Pricelist</a>
+      </div>
+        <!-- CAR RENTAL -->
+        <div class="bg-white rounded-xl shadow p-6 text-center services-section ">
+          <img src="image/mobil.png " 
+              class="mx-auto rounded mb-4" alt="Car Rental"/>
+              <h4 class="text-xl font-semibold mb-2">Car Rental</h4>
+              <p class="text-gray-600">Rent cars with driver or self-drive option, flexible for your trip.</p>
+              <p class="mt-3 text-green-700 font-bold">Start From Rp 500.000 / Day</p>
+              <a href="car_rental.html" class="btn">View Pricelist</a>
+      </div>
+        <!-- TOUR PACKAGES -->
+        <div class="bg-white rounded-xl shadow p-6 text-center services-section">
+          <img src="image/mobil.png" 
+              class="mx-auto rounded mb-4" alt="Tour Packages"/>
+            <h4 class="text-xl font-semibold mb-2">Bintan Day Tour</h4>
+            <p class="text-gray-600">Explore famous spots in Bintan in one full day with private car & driver.</p>
+            <p class="mt-3 text-green-700 font-bold">Start From Rp 800.000</p>
+        </div>
+      </div>
+
+    
+
+      <div class="text-center mt-8">
+        <a href="https://wa.me/6281234567890" 
+          class="bg-green-600 px-6 py-3 rounded-lg text-lg font-semibold shadow hover:bg-green-500 text-white book-now">
+          Book Now via WhatsApp
+        </a>
+      </div>
+    </section>
+
+<!--================== GLOW DIVIDER ================== -->
+<style>
+.glow-divider {
+  height: 3px;
+  border: none;
+  background: linear-gradient(90deg, #00ff64, #00ff64e6, #00ff64b3);
+  animation: glow 3s infinite linear;
+  border-radius: 2px;
+}
+
+@keyframes glow {
+  0% { filter: brightness(100%); }
+  50% { filter: brightness(180%); }
+  100% { filter: brightness(100%); }
+}
+</style>
+
+<hr class="glow-divider">
+
+
+<!--================== TOUR PACKAGES ================== -->
+ <!-- SERVICES SECTION -->
+    <section id="services" class="max-w-7xl mx-auto py-16 px-1 services">
+      <h3 class="text-5xl font-bold text-center mb-20 our-services">Tour Packages</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- snorkling tour -->
+        <div class="bg-white rounded-xl shadow p-6 text-center services-section">
+          <video autoplay loop muted playsinline class="w-full h-64 object-cover rounded mb-4">
+              <source src="image/WhatsApp Video 2025-10-01 at 00.43.48.mp4" type="video/mp4">
+          </video>
+            <h4 class="text-xl font-semibold mb-1">Snorkeling Tour</h4>
+            <p class="text-gray-600">Explore the beauty of the underwater world and encounter colorful
+              fish and coral reefs in an unforgettable snorkeling experience!</p>
+        <p class="mt-3 text-green-700 font-bold">Start From Rp 250.000</p>
+         <a href="taxi_tranfer.html" class="btn">View Pricelist</a>
+      </div>
+        <!-- MANGROVE FIREFLIES TOUR -->
+        <div class="bg-white rounded-xl shadow p-6 text-center services-section ">
+          <video autoplay loop muted playsinline class="w-full h-64 object-cover rounded mb-4">
+              <source src="image/mangrove.mp4" type="video/mp4">
+          </video>
+              <h4 class="text-xl font-semibold mb-2">Mangrove Fireflies Tour</h4>
+              <p class="text-gray-600">Experience the magical fireflies in their natural habitat with our guided tour.</p>
+              <p class="mt-3 text-green-700 font-bold">Start From Rp 500.000 / Day</p>
+              <a href="car_rental.html" class="btn">View Pricelist</a>
+      </div>
+        <!-- blue lake -->
+        <div class="bg-white rounded-xl shadow p-6 text-center services-section">
+          <img src="image/blue lake.jpeg" 
+              class="mx-auto rounded mb-4" alt="Tour Packages"/>
+            <h4 class="text-xl font-semibold mb-2">Blue Lake And Desert Tour</h4>
+            <p class="text-gray-600">Explore famous spots in Bintan in one full day with private car & driver.</p>
+            <p class="mt-3 text-green-700 font-bold">Start From Rp 800.000</p>
+        </div>
+        <!-- city tour -->
+         <div class="bg-white rounded-xl shadow p-6 text-center services-section">
+          <img src="image/mobil.png" 
+              class="mx-auto rounded mb-4" alt="Tour Packages"/>
+            <h4 class="text-xl font-semibold mb-2">City Tour</h4>
+            <p class="text-gray-600">Explore famous spots in Bintan in one full day with private car & driver.</p>
+            <p class="mt-3 text-green-700 font-bold">Start From Rp 800.000</p>
+        </div>
+        <!-- cycling tour --> 
+         <div class="bg-white rounded-xl shadow p-6 text-center services-section">
+          <img src="image/mobil.png" 
+              class="mx-auto rounded mb-4" alt="Tour Packages"/>
+            <h4 class="text-xl font-semibold mb-2">Bintan Cycling Tourx</h4>
+            <p class="text-gray-600">Explore famous spots in Bintan in one full day with private car & driver.</p>
+            <p class="mt-3 text-green-700 font-bold">Start From Rp 800.000</p>
+        </div>
+      </div>
+      
+      
+    </section>
+
+
+
+
+
+
+
+    <!-- FOOTER -->
+  <footer class="bg-green-800 text-white py-10 mt-16">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 px-6">
+
+      <!-- Logo & About -->
+        <div>
+          <a href="file:///D:/[1]TAHTA/Bintan_ride_taxi/index.html#" class="flex items-center space-x-3">
+        <!-- LOGO -->
+        <img src="image/logo.png" alt="Logo Bintan Taxi" class="h-20 w-auto">
+        <!-- TEXT -->
+        <div>
+          <h1 class="text-xl font-bold">Bintan Ride Taxi</h1>
+          <p class="text-sm">Your reliable partner for transportation in Bintan</p>
+        </div>
+        </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h4 class="text-xl font-bold mb-3">Contact Us</h4>
+        <p class="text-gray-200"><strong>Phone/WA:</strong> +62 812-3456-7890</p>
+        <p class="text-gray-200"><strong>Email:</strong> info@bintanride.com</p>
+        <p class="text-gray-200"><strong>Address:</strong> Bintan Island, Indonesia</p>
+      </div>
+
+    
+    <!-- Social Media -->
+  <div>
+    <h4 class="text-x1 font-bold mb-1">Follow Us</h4>
+    <div class="flex space-x-4 text-2xl">
+      <a href="https://facebook.com/" target="_blank" class="hover:text-blue-400">
+        <i class="fab fa-facebook"></i>
+      </a>
+      <a href="https://instagram.com/" target="_blank" class="hover:text-pink-400">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://tiktok.com/" target="_blank" class="hover:text-gray-400">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://wa.me/6281234567890" target="_blank" class="hover:text-green-400">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+
+
+
+  </body>
+  </html>
